@@ -12,7 +12,8 @@
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:padding="10dp">
+        android:padding="10dp"
+        android:background="#F6B1CE">
 
         <EditText
             android:id="@+id/profileNameEt"
@@ -21,6 +22,7 @@
             android:layout_marginTop="20dp"
             android:padding="12dp"
             android:hint="Enter Profile Name"
+            android:textColorHint="@color/black"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
@@ -32,6 +34,7 @@
             android:layout_height="wrap_content"
             android:padding="12dp"
             android:hint="Enter Profile Email"
+            android:textColorHint="@color/black"
             app:layout_constraintEnd_toEndOf="@+id/profileNameEt"
             app:layout_constraintStart_toStartOf="@+id/profileNameEt"
             app:layout_constraintTop_toBottomOf="@+id/profileNameEt" />
@@ -43,6 +46,7 @@
             android:layout_height="wrap_content"
             android:padding="12dp"
             android:hint="Enter Profile Date of Birth"
+            android:textColorHint="@color/black"
             app:layout_constraintEnd_toEndOf="@+id/profileEmailEt"
             app:layout_constraintStart_toStartOf="@+id/profileEmailEt"
             app:layout_constraintTop_toBottomOf="@+id/profileEmailEt" />
@@ -54,6 +58,7 @@
             android:layout_height="wrap_content"
             android:padding="12dp"
             android:hint="Enter Profile District"
+            android:textColorHint="@color/black"
             app:layout_constraintEnd_toEndOf="@+id/profileDOBEt"
             app:layout_constraintStart_toStartOf="@+id/profileDOBEt"
             app:layout_constraintTop_toBottomOf="@+id/profileDOBEt" />
@@ -65,6 +70,7 @@
             android:layout_height="wrap_content"
             android:padding="12dp"
             android:hint="Enter Profile Mobile"
+            android:textColorHint="@color/black"
             app:layout_constraintEnd_toEndOf="@+id/profileDistrictEt"
             app:layout_constraintStart_toStartOf="@+id/profileDistrictEt"
             app:layout_constraintTop_toBottomOf="@+id/profileDistrictEt" />
